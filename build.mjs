@@ -14,15 +14,15 @@ const photos=[
   ],
   [
     "flag",
-    "ANWiy9Q8YeuvpVy1JE9ADU4KgRZiBm0CLGcveGyJDvbz1xl8F7eWEnDh9Zpivx5T_sR7b-f7XoCLsvPx9EDjCwkkR6iUOz06McXJB3fEj6p0FgWtaZxa4W5SDFQzEOY1qq1i4ZyQ9emR__X3vsFg"
-  ],
-  [
-    "team",
     "ANWiy9TJ1hKNsd0MzSLV9peuQeRfo8LPxtN1sIaAmewUuMuN2PSoSN9ooFyx6VM6SppbQh93Ua_ka1IaC1okHl6QBZo7r-3NiLqOk-cntV3EM8j-i-2LhdlD9unaiFECrXRRHSDD83Qr6toYZe3M"
   ],
   [
-    "interior",
+    "team",
     "ANWiy9TJffBsnvWHkLNx0H6G3am8bkFSMvkwBFakZJ2yGeAIpaVSoT8mZXx32MT4mru7ul1D7V_7_omCS_yR4VQx8t2YBbWQZ068o1CYhXAWQ0B9bpEvIaYy-35foozC2ScBIU3zI3G1bMSi7F0"
+  ],
+  [
+    "interior",
+    "ANWiy9Q8YeuvpVy1JE9ADU4KgRZiBm0CLGcveGyJDvbz1xl8F7eWEnDh9Zpivx5T_sR7b-f7XoCLsvPx9EDjCwkkR6iUOz06McXJB3fEj6p0FgWtaZxa4W5SDFQzEOY1qq1i4ZyQ9emR__X3vsFg"
   ]
 ];
 let html=await readFile('dist/index.html','utf8');
